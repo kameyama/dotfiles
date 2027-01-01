@@ -22,6 +22,7 @@ brew "pandoc"
 brew "imagemagick"
 brew "ffmpeg"
 brew "juliaup"
+brew "elan-init"
 brew "d12frosted/emacs-plus/emacs-plus@31", args: ["with-xwidgets", "with-imagemagick"]
 
 # Apps
