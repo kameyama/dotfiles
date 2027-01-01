@@ -1,5 +1,5 @@
 # Global tool versions (migrated from ~/.tool-versions).
-# julia is managed by juliaup, so it is not listed here.
+# julia is managed by juliaup and lean by elan, so they are not listed here.
 [tools]
 python = "3.14"
 node = "22.4.1"
